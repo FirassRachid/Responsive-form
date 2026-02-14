@@ -1,0 +1,80 @@
+body{
+  background-color: rgb(80, 80, 182);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* form{
+  background-color: rgba(179, 179, 238, 0.728);
+  width: 80%;
+  padding: 10px;
+  border-radius: 10px;
+
+}
+
+form input {
+  background-color: rgba(3, 3, 131, 0.934);
+  outline: none;
+  border: none;
+  color: white;
+  padding: 5px;
+  margin-top: 5px;
+  width: 90%;
+  border-radius: 8px;
+
+}
+
+form input::placeholder{
+  color:rgba(255, 243, 106, 0.743);
+}
+
+form button{
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  height:22px ;
+  margin-top: 2px;
+  width: 91%;
+} */
+
+form{
+  background-color: rgba(179, 179, 238, 0.728);
+  width: 80%;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  border-radius: 10px;
+
+}
+
+form input {
+  background-color: rgba(3, 3, 131, 0.934);
+  outline: none;
+  border: none;
+  color: white;
+  padding: 5px;
+  width: 200px;
+  flex-grow: 1;
+  border-radius: 8px;
+
+}
+
+form input::placeholder{
+  color:rgba(255, 243, 106, 0.743);
+}
+
+form button{
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+ height:22px ;
+ margin-top: 2px;
+  flex-grow: 1;
+}
